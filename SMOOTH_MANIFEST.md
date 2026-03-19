@@ -2,24 +2,25 @@
 
 ## Projet
 - Nom: ecard
-- Type: inconnu (repo vide)
-- Client: Smooth & Design (interne)
-- Statut: archive (repo vide — aucun fichier)
+- Description: E-CARD - INFOS
+- Type: web
+- Client: Smooth & Design
+- Statut: actif
 
 ## Stack
-- Frontend: N/A
-- Backend: N/A
-- Auth: N/A
-- Base de données: N/A
-- Autres: N/A
+- Frontend: —
+- Backend: —
+- Auth: —
+- Base de données: —
+- Autres: —
 
 ## Features implémentées
-- Aucune (repo vide, probablement un projet de carte électronique non démarré)
+- (aucune feature détectée — repo minimal ou vide)
 
 ## Patterns notables
-- Architecture: Repo initialisé mais jamais alimenté
-- Collections Firestore / tables Supabase: Aucune
-- Conventions de nommage: N/A
+- Architecture: —
+- Collections Firestore / tables Supabase: —
+- Conventions de nommage: snake_case
 
 ## Réutilisabilité
-- Snippets clés: Aucun
+- Aucun snippet identifié
